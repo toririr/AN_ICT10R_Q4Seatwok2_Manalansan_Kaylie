@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classmate List</title>
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+            background-color: #f8bfd0;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        button {
+            font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background-color: #e36191;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #ca4b79;
+        }
+        ::placeholder {
+            font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+            text-align: center;
+        }
+        input {
+            font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+            width: 80%;
+            padding: 10px;
+            margin-top: 15px;
+            font-size: 1rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>Classmate List</h2>
+    <button py-click="show">Show Classmates</button>
+    <div id="output"></div>
+    <h2>Add your name!</h2>
+    <input id="name" placeholder="Input name here.">
+    <input id="section" placeholder="Input section here.">
+    <input id="fav_sub" placeholder="Input favorite subject here."><br>
+    <button py-click="add_self">Add to list!</button><br><br>
+    <div id="message"></div>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
